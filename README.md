@@ -1,23 +1,38 @@
-# Catppuccin Blood
+# ![Cat in a berry-red drop](assets/logo.svg) Catppuccin Blood
 
-An independent dark variant inspired by [Catppuccin Mocha][palette]
-and [Blood][blood]. The berry accent (`#e47a9a`) sits between the
-plum shadows and the warmer diagnostic red. It has 5.94:1 contrast
-against Base (`#221c2c`).
+**Mocha after midnight.** A blackberry dark theme for 18 apps,
+inspired by [Catppuccin Mocha][palette] and the [Blood][blood]
+programming language.
 
-![Blood palette and syntax study](assets/preview.svg)
+[![Blood syntax and six palette swatches][preview]][preview]
+
+The signature berry red (`#e47a9a`) marks the active prompt. Errors
+get a warmer coral (`#f58a8e`), so a busy terminal doesn't look like
+a failed build. Blood on Base (`#221c2c`) has **5.94:1** contrast.
+
+## Pick your port
+
+- **Agents:** [Claude Code](ports/claude/), [OpenCode](ports/opencode/),
+  [Pi](ports/pi/)
+- **Terminals:** [Ghostty](ports/ghostty/), [Rex](ports/rex/),
+  [Warp](ports/warp/), [WezTerm](ports/wezterm/),
+  [Windows Terminal](ports/windows-terminal/)
+- **Editors:** [Helix](ports/helix/), [VS Code](ports/vscode/),
+  [Zed](ports/zed/)
+- **Shell:** [Atuin](ports/atuin/), [bat](ports/bat/),
+  [Fish](ports/fish/), [Starship](ports/starship/),
+  [Television](ports/television/), [Zellij](ports/zellij/)
+- **Music:** [Spicetify](ports/spicetify/) for Comfy
 
 ## Usage
-
-Choose a native file from [ports](ports/). Examples:
 
 - **OpenCode v2:** copy the JSON into `~/.config/opencode/themes/`.
   Select `catppuccin-blood` under Open settings → Theme. The light
   mode uses OpenCode's Catppuccin light palette.
 - **Pi:** copy the JSON into `~/.pi/agent/themes/` and select
   `catppuccin-blood` in settings.
-- **Rex:** the JSON is a custom theme record for the macOS settings
-  hook. Its `id` is the dark theme ID. Keep other theme records.
+- **Rex:** use **Import Theme File** with the [Ghostty file][ghostty].
+  The Rex JSON is for macOS settings automation.
 - **Ghostty:** copy the `.conf` into `~/.config/ghostty/themes/`
   and set `theme = catppuccin-blood.conf`.
 - **Zed:** copy the JSON into `~/.config/zed/themes/` and select
@@ -49,6 +64,8 @@ The VS Code extension manifest is static.
 Based on Catppuccin, [OpenCode's v2.5.1 theme][oc], and the
 [Claude Code port][cc]. See [LICENSE](LICENSE).
 
+[preview]: assets/preview.svg
+[ghostty]: ports/ghostty/catppuccin-blood.conf
 [palette]: https://catppuccin.com/palette/
 [blood]: https://github.com/anomalyco/blood
 [spec]: https://github.com/catppuccin/catppuccin/blob/main/docs/specs.md
