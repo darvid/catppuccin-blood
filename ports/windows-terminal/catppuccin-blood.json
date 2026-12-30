@@ -1,0 +1,23 @@
+{
+  "name": "Catppuccin Blood",
+  "background": "#221c2c",
+  "foreground": "#e1d6ea",
+  "cursorColor": "#f5dfe2",
+  "selectionBackground": "#4b4056",
+  "black": "#4b4056",
+  "red": "#e47a9a",
+  "green": "#aaceac",
+  "yellow": "#f3d9a9",
+  "blue": "#a0b8f2",
+  "purple": "#cda6ed",
+  "cyan": "#92d5c8",
+  "white": "#ccc0d8",
+  "brightBlack": "#61546d",
+  "brightRed": "#f58a8e",
+  "brightGreen": "#aaceac",
+  "brightYellow": "#f3d9a9",
+  "brightBlue": "#bfbafa",
+  "brightPurple": "#efb5d9",
+  "brightCyan": "#9bd3e5",
+  "brightWhite": "#e1d6ea"
+}

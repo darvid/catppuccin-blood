@@ -1,0 +1,21 @@
+{
+  "name": "catppuccin-blood",
+  "publisher": "darvid",
+  "version": "0.1.0",
+  "displayName": "Catppuccin Blood",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Catppuccin Blood",
+        "uiTheme": "vs-dark",
+        "path": "./catppuccin-blood.json"
+      }
+    ]
+  }
+}
