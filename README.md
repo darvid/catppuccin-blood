@@ -1,4 +1,9 @@
-# ![Cat in a berry-red drop](assets/logo.svg) Catppuccin Blood
+<!-- rumdl-disable MD033 -->
+<h1 align="center">
+  <img src="assets/logo.svg" alt="Cat in a berry-red drop"><br>
+  Catppuccin Blood
+</h1>
+<!-- rumdl-enable MD033 -->
 
 **Mocha after midnight.** A blackberry dark theme for 18 apps,
 inspired by [Catppuccin Mocha][palette] and the [Blood][blood]
