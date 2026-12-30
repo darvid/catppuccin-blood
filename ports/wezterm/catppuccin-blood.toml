@@ -1,0 +1,13 @@
+[colors]
+foreground = "#e1d6ea"
+background = "#221c2c"
+cursor_bg = "#f5dfe2"
+cursor_fg = "#130f1b"
+cursor_border = "#f5dfe2"
+selection_bg = "#4b4056"
+selection_fg = "#e1d6ea"
+ansi = ["#4b4056", "#e47a9a", "#aaceac", "#f3d9a9", "#a0b8f2", "#cda6ed", "#92d5c8", "#ccc0d8"]
+brights = ["#61546d", "#f58a8e", "#aaceac", "#f3d9a9", "#bfbafa", "#efb5d9", "#9bd3e5", "#e1d6ea"]
+
+[metadata]
+name = "Catppuccin Blood"

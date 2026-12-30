@@ -1,0 +1,29 @@
+# name: 'Catppuccin Blood'
+# preferred_background: 221c2c
+
+fish_color_normal e1d6ea
+fish_color_command a0b8f2
+fish_color_param f2c1c8
+fish_color_keyword e47a9a
+fish_color_quote aaceac
+fish_color_redirection efb5d9
+fish_color_end f2af91
+fish_color_comment a395b0
+fish_color_error f58a8e
+fish_color_gray 796c86
+fish_color_selection --background=372e41
+fish_color_search_match --background=372e41
+fish_color_option aaceac
+fish_color_operator efb5d9
+fish_color_escape d99bb1
+fish_color_autosuggestion 796c86
+fish_color_cancel f58a8e
+fish_color_cwd f3d9a9
+fish_color_user 92d5c8
+fish_color_host a0b8f2
+fish_color_host_remote aaceac
+fish_color_status f58a8e
+fish_pager_color_progress 796c86
+fish_pager_color_prefix efb5d9
+fish_pager_color_completion e1d6ea
+fish_pager_color_description 796c86

@@ -1,0 +1,12 @@
+[theme]
+name = "catppuccin-blood"
+
+[colors]
+AlertInfo = "#aaceac"
+AlertWarn = "#f2af91"
+AlertError = "#f58a8e"
+Annotation = "#cda6ed"
+Base = "#e1d6ea"
+Guidance = "#a395b0"
+Important = "#f58a8e"
+Title = "#e47a9a"

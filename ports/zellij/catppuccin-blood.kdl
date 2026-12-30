@@ -1,0 +1,15 @@
+themes {
+  catppuccin-blood {
+    bg "#61546d" // Surface2
+    fg "#e1d6ea"
+    red "#f58a8e"
+    green "#aaceac"
+    blue "#a0b8f2"
+    yellow "#f3d9a9"
+    magenta "#e47a9a" // Blood
+    orange "#f2af91" // Peach
+    cyan "#9bd3e5" // Sky
+    black "#1b1624" // Mantle
+    white "#e1d6ea"
+  }
+}

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570">
+  <title>catppuccin-blood — a Pi theme study</title>
+  <rect width="960" height="570" fill="#130f1b"/>
+  <g font-family="Menlo,monospace" fill="#e1d6ea">
+    <path fill="#e47a9a" d="M74 34C65 54 50 64 50 79a24 24 0 0 0 48 0C98 64 83 54 74 34"/>
+    <path fill="#130f1b" d="M58 73l2-9 8 7q6-2 12 0l8-7 2 9q5 19-16 19T58 73"/>
+    <path stroke="#f3d9a9" stroke-width="3" stroke-linecap="round" d="M68 79v3m12-3v3"/>
+    <text x="120" y="86" font-size="42" font-weight="bold">catppuccin<tspan fill="#e47a9a">-blood</tspan></text>
+    <path fill="#f3d9a9" d="M872 39a30 30 0 1 0 37 39 34 34 0 0 1-37-39"/>
+    <path fill="#cda6ed" d="M905 30l3 10 10 3-10 3-3 10-3-10-10-3 10-3zM825 76l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+    <rect x="48" y="137" width="864" height="239" rx="16" fill="#221c2c"/>
+    <g font-size="23">
+      <text x="82" y="189" fill="#a395b0">// only after sundown</text>
+      <text x="82" y="232" fill="#ccc0d8"><tspan fill="#e47a9a">pub fn</tspan> <tspan fill="#bfbafa">wake</tspan>(<tspan fill="#f5dfe2">hour</tspan>: <tspan fill="#cda6ed">u64</tspan>) <tspan fill="#9bd3e5">-&gt;</tspan> <tspan fill="#cda6ed">bool</tspan> {</text>
+      <text x="138" y="275" fill="#f5dfe2">hour <tspan fill="#9bd3e5">&gt;=</tspan> <tspan fill="#f2af91">18</tspan> <tspan fill="#9bd3e5">||</tspan> hour <tspan fill="#9bd3e5">&lt;</tspan> <tspan fill="#f2af91">6</tspan></text>
+      <text x="82" y="318" fill="#ccc0d8">}</text>
+      <text x="880" y="345" text-anchor="end" font-size="17" fill="#aaceac">✓ 2 passed</text>
+    </g>
+    <g font-size="17" text-anchor="middle">
+      <rect x="48" y="413" width="134" height="63" rx="12" fill="#e47a9a"/>
+      <rect x="194" y="413" width="134" height="63" rx="12" fill="#d99bb1"/>
+      <rect x="340" y="413" width="134" height="63" rx="12" fill="#cda6ed"/>
+      <rect x="486" y="413" width="134" height="63" rx="12" fill="#bfbafa"/>
+      <rect x="632" y="413" width="134" height="63" rx="12" fill="#aaceac"/>
+      <rect x="778" y="413" width="134" height="63" rx="12" fill="#f3d9a9"/>
+      <text x="115" y="507">blood</text><text x="261" y="507">maroon</text><text x="407" y="507">mauve</text><text x="553" y="507">lavender</text><text x="699" y="507">green</text><text x="845" y="507">yellow</text>
+      <g fill="#b5a9c2"><text x="115" y="532">#e47a9a</text><text x="261" y="532">#d99bb1</text><text x="407" y="532">#cda6ed</text><text x="553" y="532">#bfbafa</text><text x="699" y="532">#aaceac</text><text x="845" y="532">#f3d9a9</text></g>
+    </g>
+  </g>
+</svg>
